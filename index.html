@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Kalkulator BMI</title>
+<link rel="stylesheet" href="styl.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<header>
+    <h1>Kalkulator BMI</h1>
+</header>
+<div class="layout">
+    <div class="panel-lewy">
+        <h2>Wybierz opcję</h2>
+        <ul>
+            <li><a href="index.html">Oblicz BMI</a></li>
+            <li><a href="o-bmi.html">Co to jest BMI?</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+    </div>
+    <div class="panel-prawy">
+        <h2>Oblicz swój wskaźnik BMI</h2>
+        <label>Waga (kg):</label><br>
+        <input type="number" id="waga"><br><br>
+        <label>Wzrost (cm):</label><br>
+        <input type="number" id="wzrost"><br><br>
+        <button id="oblicz">Oblicz BMI</button>
+        <p id="wynik"></p>
+    </div>
+</div>
+</body>
+</html>
